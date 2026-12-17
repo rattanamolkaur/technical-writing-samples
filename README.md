@@ -26,6 +26,16 @@ A REST API documentation sample demonstrating developer-focused content for a fi
 
 ---
 
+### Star Wars API (SWAPI) — Developer Documentation
+
+A REST API documentation sample for the public Star Wars API, covering the People resource, GET endpoints, JSON response examples, response parameters, and Postman testing. Includes the original reviewed assignment (PDF).
+
+**Demonstrates:** REST API documentation · API reference writing · JSON · HTTP GET · Postman · Markdown · Docs-as-code
+
+[View the SWAPI documentation project](api-documentation/swapi/)
+
+---
+
 ### Business Intelligence Calendar — User Guide
 
 A task-based user documentation sample demonstrating conceptual and procedural content for managing calendars and scheduling reports in a business intelligence application.
